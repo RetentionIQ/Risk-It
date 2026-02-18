@@ -2,10 +2,10 @@ using UnityEngine;
 
 public class DROP : MonoBehaviour
 {
-
+    private float timeToHide = 4f;
     private void Start()
     {
-        Invoke("Hide", 4);
+        Invoke("Hide", timeToHide);
     }
 
 
@@ -16,3 +16,4 @@ public class DROP : MonoBehaviour
 
 
 }
+
